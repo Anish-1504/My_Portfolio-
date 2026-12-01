@@ -2,7 +2,7 @@
 
 A personal portfolio website showcasing my journey as an **AI Engineer specializing in Generative AI, Machine Learning, and LLM-based application development**.
 
-Built using HTML, CSS, and JavaScript, this portfolio highlights my technical skills, hands-on projects, professional experience, education, certifications, and achievements.
+Built using HTML, this portfolio highlights my technical skills, hands-on projects, professional experience, education, certifications, and achievements.
 
 ### Key Highlights
 - Generative AI and Large Language Models (LLMs)
